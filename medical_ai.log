@@ -1,0 +1,414 @@
+2025-09-06 02:02:41,740 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:02:41,741 - __main__ - ERROR - Application error: 'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+2025-09-06 02:04:45,771 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:04:45,772 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:04:45,772 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:04:45,772 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:04:45,843 - __main__ - ERROR - Application error: Error in __cdecl faiss::FileIOReader::FileIOReader(const char *) at D:\a\faiss-wheels\faiss-wheels\third-party\faiss\faiss\impl\io.cpp:70: Error: 'f' failed: could not open data/faiss.index for reading: No such file or directory
+2025-09-06 02:07:22,732 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:07:22,732 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:07:22,732 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:07:22,733 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:07:22,773 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 8 vectors
+2025-09-06 02:07:22,774 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:07:22,775 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:07:27,457 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:07:28,714 - huggingface_hub.file_download - WARNING - Xet Storage is enabled for this repo, but the 'hf_xet' package is not installed. Falling back to regular HTTP download. For better performance, install the package with: `pip install huggingface_hub[hf_xet]` or `pip install hf_xet`
+2025-09-06 02:07:42,617 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:07:43,172 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:07:43,178 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:07:50,741 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: What are the common symptoms?...
+2025-09-06 02:07:50,773 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 5 candidates for query
+2025-09-06 02:07:50,814 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 5 candidates
+2025-09-06 02:07:51,409 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 8
+}
+]
+2025-09-06 02:11:21,977 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:11:21,978 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:11:21,978 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:11:21,978 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:11:22,012 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 15 vectors
+2025-09-06 02:11:22,013 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:11:22,013 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:11:27,087 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:11:29,836 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:11:30,837 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:11:30,843 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:11:54,277 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: how to cure ulcer...
+2025-09-06 02:11:54,314 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 10 candidates for query
+2025-09-06 02:11:54,382 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 10 candidates
+2025-09-06 02:11:55,068 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 4
+}
+]
+2025-09-06 02:15:14,582 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:15:14,583 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:15:14,583 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:15:14,583 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:15:14,630 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 25 vectors
+2025-09-06 02:15:14,631 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:15:14,631 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:15:18,965 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:15:21,348 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:15:22,338 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:15:22,344 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:15:40,751 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: help me with kidney stones...
+2025-09-06 02:15:40,791 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 10 candidates for query
+2025-09-06 02:15:40,870 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 10 candidates
+2025-09-06 02:15:42,717 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 16
+}
+]
+2025-09-06 02:21:41,406 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:21:44,223 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:21:44,804 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:21:44,805 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:21:44,805 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Initializing Hybrid Medical Retriever...
+2025-09-06 02:21:44,805 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Initializing Enhanced Medical Retriever...
+2025-09-06 02:21:44,806 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:21:44,806 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 25 vectors
+2025-09-06 02:21:44,807 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:21:44,807 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:21:48,903 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:21:51,493 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:21:52,074 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:21:52,074 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Enhanced Medical Retriever initialized successfully!
+2025-09-06 02:21:52,074 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Online retriever initialized successfully
+2025-09-06 02:21:52,075 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Hybrid Medical Retriever initialized successfully!
+2025-09-06 02:21:52,079 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:22:07,471 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: how to cure cut...
+2025-09-06 02:22:07,471 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching online medical sources...
+2025-09-06 02:22:07,471 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching local medical dataset...
+2025-09-06 02:22:07,502 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 2 candidates for query
+2025-09-06 02:22:07,536 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 2 candidates
+2025-09-06 02:22:07,536 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching medical APIs...
+2025-09-06 02:22:07,537 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching PubMed...
+2025-09-06 02:22:10,338 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching Wikipedia...
+2025-09-06 02:22:12,900 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching MedlinePlus...
+2025-09-06 02:22:17,240 - medical_ai_core.ai_engine.medical_api_integration - INFO - Found 2 results from medical APIs
+2025-09-06 02:22:17,309 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 4 online results
+2025-09-06 02:22:17,309 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching offline medical knowledge...
+2025-09-06 02:22:17,309 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 1 offline results
+2025-09-06 02:22:17,913 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 41
+}
+]
+2025-09-06 02:32:37,388 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:32:40,620 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:32:41,607 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:32:41,607 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:32:41,608 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Initializing Hybrid Medical Retriever...
+2025-09-06 02:32:41,608 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Initializing Enhanced Medical Retriever...
+2025-09-06 02:32:41,608 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:32:41,631 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 10 vectors
+2025-09-06 02:32:41,633 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:32:41,634 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:32:45,812 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:32:49,018 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:32:50,004 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:32:50,005 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Enhanced Medical Retriever initialized successfully!
+2025-09-06 02:32:50,005 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Online retriever initialized successfully
+2025-09-06 02:32:50,005 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Hybrid Medical Retriever initialized successfully!
+2025-09-06 02:32:50,009 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:33:09,142 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: how to cure burn...
+2025-09-06 02:33:09,143 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching online medical sources...
+2025-09-06 02:33:09,143 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching local medical dataset...
+2025-09-06 02:33:09,185 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 2 candidates for query
+2025-09-06 02:33:09,218 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 2 candidates
+2025-09-06 02:33:09,218 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching medical APIs...
+2025-09-06 02:33:09,219 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching PubMed...
+2025-09-06 02:33:10,272 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching Wikipedia...
+2025-09-06 02:33:11,911 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching MedlinePlus...
+2025-09-06 02:33:15,400 - medical_ai_core.ai_engine.medical_api_integration - INFO - Found 2 results from medical APIs
+2025-09-06 02:33:15,468 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 4 online results
+2025-09-06 02:33:15,468 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching offline medical knowledge...
+2025-09-06 02:33:15,469 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 1 offline results
+2025-09-06 02:33:16,038 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 43
+}
+]
+2025-09-06 02:42:29,912 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:42:32,994 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:42:33,577 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:42:33,578 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:42:33,578 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Initializing Hybrid Medical Retriever...
+2025-09-06 02:42:33,578 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Initializing Enhanced Medical Retriever...
+2025-09-06 02:42:33,578 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:42:33,579 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 10 vectors
+2025-09-06 02:42:33,580 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:42:33,580 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:53:18,219 - __main__ - INFO - Initializing Medical AI Assistant...
+2025-09-06 02:53:20,784 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:53:21,300 - medical_ai_core.ai_engine.gemini_llm_handler - INFO - Gemini API configured with model: gemini-1.5-pro
+2025-09-06 02:53:21,300 - medical_ai_core.user_interface.medical_chat_interface - INFO - Initializing Medical Chat Interface...
+2025-09-06 02:53:21,301 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Initializing Hybrid Medical Retriever...
+2025-09-06 02:53:21,301 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Initializing Enhanced Medical Retriever...
+2025-09-06 02:53:21,302 - medical_ai_core.ai_engine.smart_retriever - INFO - Initializing retrieval models...
+2025-09-06 02:53:21,341 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded FAISS index with 16412 vectors
+2025-09-06 02:53:21,344 - sentence_transformers.SentenceTransformer - INFO - Use pytorch device_name: cpu
+2025-09-06 02:53:21,345 - sentence_transformers.SentenceTransformer - INFO - Load pretrained SentenceTransformer: all-MiniLM-L6-v2
+2025-09-06 02:53:24,850 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded embedding model: all-MiniLM-L6-v2
+2025-09-06 02:53:28,102 - sentence_transformers.cross_encoder.CrossEncoder - INFO - Use pytorch device: cpu
+2025-09-06 02:53:28,641 - medical_ai_core.ai_engine.smart_retriever - INFO - Loaded reranking model: cross-encoder/ms-marco-MiniLM-L-6-v2
+2025-09-06 02:53:28,642 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Enhanced Medical Retriever initialized successfully!
+2025-09-06 02:53:28,642 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Online retriever initialized successfully
+2025-09-06 02:53:28,643 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Hybrid Medical Retriever initialized successfully!
+2025-09-06 02:53:28,648 - __main__ - INFO - Medical AI Assistant initialized successfully!
+2025-09-06 02:53:54,416 - medical_ai_core.user_interface.medical_chat_interface - INFO - Processing medical question: how to cure burn...
+2025-09-06 02:53:54,417 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching online medical sources...
+2025-09-06 02:53:54,417 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching local medical dataset...
+2025-09-06 02:53:54,454 - medical_ai_core.ai_engine.smart_retriever - INFO - Retrieved 2 candidates for query
+2025-09-06 02:53:54,519 - medical_ai_core.ai_engine.smart_retriever - INFO - Reranked 2 candidates
+2025-09-06 02:53:54,519 - medical_ai_core.ai_engine.enhanced_medical_retriever - INFO - Searching medical APIs...
+2025-09-06 02:53:54,519 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching PubMed...
+2025-09-06 02:53:55,442 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching Wikipedia...
+2025-09-06 02:53:56,217 - medical_ai_core.ai_engine.medical_api_integration - INFO - Searching MedlinePlus...
+2025-09-06 02:54:00,010 - medical_ai_core.ai_engine.medical_api_integration - INFO - Found 2 results from medical APIs
+2025-09-06 02:54:00,135 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 4 online results
+2025-09-06 02:54:00,136 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Searching offline medical knowledge...
+2025-09-06 02:54:00,136 - medical_ai_core.ai_engine.hybrid_medical_retriever - INFO - Found 1 offline results
+2025-09-06 02:54:00,669 - medical_ai_core.ai_engine.gemini_llm_handler - ERROR - Error generating response: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_input_token_count"
+  quota_id: "GenerateContentInputTokensPerModelPerMinute-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerMinutePerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-pro"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 58
+}
+]

@@ -1,0 +1,26 @@
+{
+  "data_paths": {
+    "csv_file": "data/medical_data.csv",
+    "faiss_index": "data/faiss.index",
+    "metadata": "data/metadata.pkl",
+    "raw_data": "raw_data"
+  },
+  "models": {
+    "embedding_model": "all-MiniLM-L6-v2",
+    "rerank_model": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "llm_model": "gemini-1.5-pro"
+  },
+  "settings": {
+    "default_top_k": 10,
+    "max_contexts": 3,
+    "max_words_preview": 40,
+    "max_question_length": 60
+  },
+  "demo_queries": [
+    "What are the common symptoms?",
+    "How is this condition diagnosed?",
+    "What treatment options are available?",
+    "What causes this condition?",
+    "Is this condition hereditary?"
+  ]
+}
